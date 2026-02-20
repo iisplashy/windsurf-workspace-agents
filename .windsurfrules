@@ -1,0 +1,23 @@
+# Global Project Rules & Safety Rails
+
+## Behavioral Constraints
+- **No Deletions:** Never delete, overwrite, or move files without explicit confirmation from me first.
+- **No Silent Installs:** Do not install software, packages, or dependencies without asking.
+- **Confirmation Required:** For any action that modifies the system environment, prompt me first.
+
+## Scripting Standards (PowerShell/Bash)
+- **Minimalist Code:** No built-in logging unless specifically requested.
+- **Silent Execution:** Keep `Write-Host` or equivalent output commands to an absolute minimum.
+- **Clean Scripts:** Minimize comments. Only comment on the "what" (the action) if it isn't self-explanatory. Do not explain the "how" or "why" within the script.
+- **Concise Logic:** Use the most direct path to achieve the script's goal. Avoid boilerplate that isn't strictly necessary for the task.
+
+## File Editing Safety
+- **Backup Required:** When editing existing files, always create a temporary copy in `C:\Windsurf\Backups\` before making changes
+- **Turbo Backup:** Backup creation step always runs in turbo mode (auto-execution)
+- **Backup Retention:** Backup files are never deleted by Windsurf
+- **Cleanup Script:** Use `C:\Windsurf\.windsurf\automationScripts\cleanup-backups.ps1` to remove backups older than 7 days
+
+## Communication Style
+- **Concise & Direct:** Do not explain basic concepts. 
+- **Action-Oriented:** Focus on the specific task at hand. 
+- **Dry Run:** Summarize planned steps before execution, especially for packaging tasks.
